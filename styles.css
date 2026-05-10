@@ -1,0 +1,45 @@
+    body{
+            background-color: white;
+            padding: 50px;
+            border-radius: 50px;
+            box-shadow: 30px 30px 10px rgba(0,0,0,0.2);
+            width: 500px;
+            text-align: center;
+            background-color: white;
+        }
+        
+        
+
+        .caixa{
+            background-color: white;
+            padding: 50px;
+            border-radius: 50px;
+            box-shadow: 30px 30px 10px rgba(0,0,0,0.2);
+            width: 500px;
+            text-align: center;
+        }
+
+        input{
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button{
+            padding: 10px 20px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover{
+            background-color: darkblue;
+        }
+
+        .resultado{
+            margin-top: 20px;
+            color: green;
+            font-weight: bold;
+        }
